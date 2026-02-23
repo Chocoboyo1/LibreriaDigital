@@ -1,0 +1,81 @@
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: #f0f4f8;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Contenedor principal */
+
+.container {
+    max-width: 420px;
+    margin: auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* Títulos */
+
+h1 {
+    color: #1f2937;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #4b5563;
+    font-weight: normal;
+}
+
+/* Formulario */
+
+.formulario {
+    margin: 15px 0;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 6px 0;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+}
+
+/* Botones */
+
+button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    background: #6366f1;
+    color: white;
+    cursor: pointer;
+}
+
+/* Lista */
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #f9fafb;
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 4px solid #6366f1;
+}
+
+/* Botón eliminar */
+
+li button {
+    background: #ef4444;
+    font-size: 12px;
+    padding: 4px 8px;
+}
